@@ -1,2 +1,3 @@
 This is accounts file
 account holder and account type details
+add account opening and closing information
